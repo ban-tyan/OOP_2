@@ -1,0 +1,927 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.9.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Система управления расписанием: Класс Time</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">Система управления расписанием
+   &#160;<span id="projectnumber">1.0</span>
+   </div>
+   <div id="projectbrief">Программа для создания и управления расписанием событий</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.1 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "search",false,'Поиск','.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(document).ready(function(){initNavTree('class_time.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pub-static-methods">Открытые статические члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="#pri-static-attribs">Закрытые статические данные</a> &#124;
+<a href="class_time-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle">
+<div class="title">Класс Time</div>  </div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс для работы со временем (часы, минуты, секунды)  
+ <a href="class_time.html#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_time_schedule_8h_source.html">TimeSchedule.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a4245e409c7347d1d671858962c2ca3b5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#a4245e409c7347d1d671858962c2ca3b5">Time</a> ()</td></tr>
+<tr class="memdesc:a4245e409c7347d1d671858962c2ca3b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор по умолчанию  <a href="class_time.html#a4245e409c7347d1d671858962c2ca3b5">Подробнее...</a><br /></td></tr>
+<tr class="separator:a4245e409c7347d1d671858962c2ca3b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a92491fd96ed1f4735d053080e3e47a32"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#a92491fd96ed1f4735d053080e3e47a32">Time</a> (int h, int m, int s)</td></tr>
+<tr class="memdesc:a92491fd96ed1f4735d053080e3e47a32"><td class="mdescLeft">&#160;</td><td class="mdescRight">Параметрический конструктор  <a href="class_time.html#a92491fd96ed1f4735d053080e3e47a32">Подробнее...</a><br /></td></tr>
+<tr class="separator:a92491fd96ed1f4735d053080e3e47a32"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a63cfbd7b36e730a3a62388df19ef3c6c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#a63cfbd7b36e730a3a62388df19ef3c6c">Time</a> (const <a class="el" href="class_time.html">Time</a> &amp;other)</td></tr>
+<tr class="memdesc:a63cfbd7b36e730a3a62388df19ef3c6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор копирования  <a href="class_time.html#a63cfbd7b36e730a3a62388df19ef3c6c">Подробнее...</a><br /></td></tr>
+<tr class="separator:a63cfbd7b36e730a3a62388df19ef3c6c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1e92dbe963fa3cdd6bea207680f5f6d1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#a1e92dbe963fa3cdd6bea207680f5f6d1">~Time</a> ()</td></tr>
+<tr class="memdesc:a1e92dbe963fa3cdd6bea207680f5f6d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Деструктор  <a href="class_time.html#a1e92dbe963fa3cdd6bea207680f5f6d1">Подробнее...</a><br /></td></tr>
+<tr class="separator:a1e92dbe963fa3cdd6bea207680f5f6d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1306bae8b36616d83dbaaa3b5e3f6c25"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#a1306bae8b36616d83dbaaa3b5e3f6c25">getHours</a> () const</td></tr>
+<tr class="memdesc:a1306bae8b36616d83dbaaa3b5e3f6c25"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает часы  <a href="class_time.html#a1306bae8b36616d83dbaaa3b5e3f6c25">Подробнее...</a><br /></td></tr>
+<tr class="separator:a1306bae8b36616d83dbaaa3b5e3f6c25"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a06d35e6dcd19e0a1d335d24c24fe624c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#a06d35e6dcd19e0a1d335d24c24fe624c">getMinutes</a> () const</td></tr>
+<tr class="memdesc:a06d35e6dcd19e0a1d335d24c24fe624c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает минуты  <a href="class_time.html#a06d35e6dcd19e0a1d335d24c24fe624c">Подробнее...</a><br /></td></tr>
+<tr class="separator:a06d35e6dcd19e0a1d335d24c24fe624c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a71e669726bfe6fc37aaf0b1eeaf9659c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#a71e669726bfe6fc37aaf0b1eeaf9659c">getSeconds</a> () const</td></tr>
+<tr class="memdesc:a71e669726bfe6fc37aaf0b1eeaf9659c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает секунды  <a href="class_time.html#a71e669726bfe6fc37aaf0b1eeaf9659c">Подробнее...</a><br /></td></tr>
+<tr class="separator:a71e669726bfe6fc37aaf0b1eeaf9659c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a55e7ec82d5f390aa1896084e25a0f5a5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_time.html">Time</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#a55e7ec82d5f390aa1896084e25a0f5a5">operator++</a> ()</td></tr>
+<tr class="memdesc:a55e7ec82d5f390aa1896084e25a0f5a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Префиксный инкремент  <a href="class_time.html#a55e7ec82d5f390aa1896084e25a0f5a5">Подробнее...</a><br /></td></tr>
+<tr class="separator:a55e7ec82d5f390aa1896084e25a0f5a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9d672dbfc01b4d7f7d5789640017dc37"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_time.html">Time</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#a9d672dbfc01b4d7f7d5789640017dc37">operator++</a> (int)</td></tr>
+<tr class="memdesc:a9d672dbfc01b4d7f7d5789640017dc37"><td class="mdescLeft">&#160;</td><td class="mdescRight">Постфиксный инкремент  <a href="class_time.html#a9d672dbfc01b4d7f7d5789640017dc37">Подробнее...</a><br /></td></tr>
+<tr class="separator:a9d672dbfc01b4d7f7d5789640017dc37"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aec3bc84a5b3337a828e3d493dea7a699"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_time.html">Time</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#aec3bc84a5b3337a828e3d493dea7a699">operator--</a> ()</td></tr>
+<tr class="memdesc:aec3bc84a5b3337a828e3d493dea7a699"><td class="mdescLeft">&#160;</td><td class="mdescRight">Префиксный декремент  <a href="class_time.html#aec3bc84a5b3337a828e3d493dea7a699">Подробнее...</a><br /></td></tr>
+<tr class="separator:aec3bc84a5b3337a828e3d493dea7a699"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a85163ad1cd28df7cfdd827a013692424"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_time.html">Time</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#a85163ad1cd28df7cfdd827a013692424">operator--</a> (int)</td></tr>
+<tr class="memdesc:a85163ad1cd28df7cfdd827a013692424"><td class="mdescLeft">&#160;</td><td class="mdescRight">Постфиксный декремент  <a href="class_time.html#a85163ad1cd28df7cfdd827a013692424">Подробнее...</a><br /></td></tr>
+<tr class="separator:a85163ad1cd28df7cfdd827a013692424"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b4dbd2773e42130e0d1cf5eeca6f6d7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_time.html">Time</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#a8b4dbd2773e42130e0d1cf5eeca6f6d7">operator+=</a> (const <a class="el" href="class_time.html">Time</a> &amp;other)</td></tr>
+<tr class="memdesc:a8b4dbd2773e42130e0d1cf5eeca6f6d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сложение с присваиванием  <a href="class_time.html#a8b4dbd2773e42130e0d1cf5eeca6f6d7">Подробнее...</a><br /></td></tr>
+<tr class="separator:a8b4dbd2773e42130e0d1cf5eeca6f6d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad71b28abe6b00c8c1587e94ec945bbb8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_time.html">Time</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#ad71b28abe6b00c8c1587e94ec945bbb8">operator-=</a> (const <a class="el" href="class_time.html">Time</a> &amp;other)</td></tr>
+<tr class="memdesc:ad71b28abe6b00c8c1587e94ec945bbb8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычитание с присваиванием  <a href="class_time.html#ad71b28abe6b00c8c1587e94ec945bbb8">Подробнее...</a><br /></td></tr>
+<tr class="separator:ad71b28abe6b00c8c1587e94ec945bbb8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acc7c3d913d26e9e05592feae2c3af32e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_time.html">Time</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#acc7c3d913d26e9e05592feae2c3af32e">operator+</a> (const <a class="el" href="class_time.html">Time</a> &amp;other) const</td></tr>
+<tr class="memdesc:acc7c3d913d26e9e05592feae2c3af32e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сложение времени  <a href="class_time.html#acc7c3d913d26e9e05592feae2c3af32e">Подробнее...</a><br /></td></tr>
+<tr class="separator:acc7c3d913d26e9e05592feae2c3af32e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a190a528ef979071753f32a8ae13a0e3f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_time.html">Time</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#a190a528ef979071753f32a8ae13a0e3f">operator-</a> (const <a class="el" href="class_time.html">Time</a> &amp;other) const</td></tr>
+<tr class="memdesc:a190a528ef979071753f32a8ae13a0e3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычитание времени  <a href="class_time.html#a190a528ef979071753f32a8ae13a0e3f">Подробнее...</a><br /></td></tr>
+<tr class="separator:a190a528ef979071753f32a8ae13a0e3f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a59a0b94a48a14950cca38b29c78c5ebd"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#a59a0b94a48a14950cca38b29c78c5ebd">operator&lt;</a> (const <a class="el" href="class_time.html">Time</a> &amp;other) const</td></tr>
+<tr class="memdesc:a59a0b94a48a14950cca38b29c78c5ebd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Меньше  <a href="class_time.html#a59a0b94a48a14950cca38b29c78c5ebd">Подробнее...</a><br /></td></tr>
+<tr class="separator:a59a0b94a48a14950cca38b29c78c5ebd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4838503f3fd5f3e0247f5776977e39a7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#a4838503f3fd5f3e0247f5776977e39a7">operator&gt;</a> (const <a class="el" href="class_time.html">Time</a> &amp;other) const</td></tr>
+<tr class="memdesc:a4838503f3fd5f3e0247f5776977e39a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Больше  <a href="class_time.html#a4838503f3fd5f3e0247f5776977e39a7">Подробнее...</a><br /></td></tr>
+<tr class="separator:a4838503f3fd5f3e0247f5776977e39a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a429e31172b1abb3978c520abb1294b89"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#a429e31172b1abb3978c520abb1294b89">operator&lt;=</a> (const <a class="el" href="class_time.html">Time</a> &amp;other) const</td></tr>
+<tr class="memdesc:a429e31172b1abb3978c520abb1294b89"><td class="mdescLeft">&#160;</td><td class="mdescRight">Меньше или равно  <a href="class_time.html#a429e31172b1abb3978c520abb1294b89">Подробнее...</a><br /></td></tr>
+<tr class="separator:a429e31172b1abb3978c520abb1294b89"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5ba0751f4e73911d5c9e7cb03e79cde9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#a5ba0751f4e73911d5c9e7cb03e79cde9">operator&gt;=</a> (const <a class="el" href="class_time.html">Time</a> &amp;other) const</td></tr>
+<tr class="memdesc:a5ba0751f4e73911d5c9e7cb03e79cde9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Больше или равно  <a href="class_time.html#a5ba0751f4e73911d5c9e7cb03e79cde9">Подробнее...</a><br /></td></tr>
+<tr class="separator:a5ba0751f4e73911d5c9e7cb03e79cde9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6641072fd269c2d810b98956f80dacd3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#a6641072fd269c2d810b98956f80dacd3">operator==</a> (const <a class="el" href="class_time.html">Time</a> &amp;other) const</td></tr>
+<tr class="memdesc:a6641072fd269c2d810b98956f80dacd3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Равно  <a href="class_time.html#a6641072fd269c2d810b98956f80dacd3">Подробнее...</a><br /></td></tr>
+<tr class="separator:a6641072fd269c2d810b98956f80dacd3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac5c4c0faf1db19d9213f8755d4bb9f7a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#ac5c4c0faf1db19d9213f8755d4bb9f7a">operator!=</a> (const <a class="el" href="class_time.html">Time</a> &amp;other) const</td></tr>
+<tr class="memdesc:ac5c4c0faf1db19d9213f8755d4bb9f7a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Не равно  <a href="class_time.html#ac5c4c0faf1db19d9213f8755d4bb9f7a">Подробнее...</a><br /></td></tr>
+<tr class="separator:ac5c4c0faf1db19d9213f8755d4bb9f7a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aded0696e52172d49b91e76d69cbcdb37"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#aded0696e52172d49b91e76d69cbcdb37">show</a> () const</td></tr>
+<tr class="memdesc:aded0696e52172d49b91e76d69cbcdb37"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вывод времени в формате HH:MM:SS.  <a href="class_time.html#aded0696e52172d49b91e76d69cbcdb37">Подробнее...</a><br /></td></tr>
+<tr class="separator:aded0696e52172d49b91e76d69cbcdb37"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-static-methods"></a>
+Открытые статические члены</h2></td></tr>
+<tr class="memitem:a3fb722cf4d1a2b1e965f518be59be582"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#a3fb722cf4d1a2b1e965f518be59be582">getCount</a> ()</td></tr>
+<tr class="memdesc:a3fb722cf4d1a2b1e965f518be59be582"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить количество созданных объектов <a class="el" href="class_time.html" title="Класс для работы со временем (часы, минуты, секунды)">Time</a>.  <a href="class_time.html#a3fb722cf4d1a2b1e965f518be59be582">Подробнее...</a><br /></td></tr>
+<tr class="separator:a3fb722cf4d1a2b1e965f518be59be582"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:aa207ff7d820b4c32f22e1474a931b195"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#aa207ff7d820b4c32f22e1474a931b195">hours</a></td></tr>
+<tr class="memdesc:aa207ff7d820b4c32f22e1474a931b195"><td class="mdescLeft">&#160;</td><td class="mdescRight">Часы (0-23)  <a href="class_time.html#aa207ff7d820b4c32f22e1474a931b195">Подробнее...</a><br /></td></tr>
+<tr class="separator:aa207ff7d820b4c32f22e1474a931b195"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acdca8b13b904057dfec90b68f3092bc4"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#acdca8b13b904057dfec90b68f3092bc4">minutes</a></td></tr>
+<tr class="memdesc:acdca8b13b904057dfec90b68f3092bc4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Минуты (0-59)  <a href="class_time.html#acdca8b13b904057dfec90b68f3092bc4">Подробнее...</a><br /></td></tr>
+<tr class="separator:acdca8b13b904057dfec90b68f3092bc4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4eda0725cd2272762ceae3336ca07db6"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#a4eda0725cd2272762ceae3336ca07db6">seconds</a></td></tr>
+<tr class="memdesc:a4eda0725cd2272762ceae3336ca07db6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Секунды (0-59)  <a href="class_time.html#a4eda0725cd2272762ceae3336ca07db6">Подробнее...</a><br /></td></tr>
+<tr class="separator:a4eda0725cd2272762ceae3336ca07db6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-static-attribs"></a>
+Закрытые статические данные</h2></td></tr>
+<tr class="memitem:ace8aa767b0371d616eec6257150f712c"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_time.html#ace8aa767b0371d616eec6257150f712c">count</a> = 0</td></tr>
+<tr class="memdesc:ace8aa767b0371d616eec6257150f712c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Счетчик созданных объектов <a class="el" href="class_time.html" title="Класс для работы со временем (часы, минуты, секунды)">Time</a>.  <a href="class_time.html#ace8aa767b0371d616eec6257150f712c">Подробнее...</a><br /></td></tr>
+<tr class="separator:ace8aa767b0371d616eec6257150f712c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс для работы со временем (часы, минуты, секунды) </p>
+<p>Класс предоставляет функциональность для хранения и операций со временем, включая арифметические операции и сравнения. </p>
+</div><h2 class="groupheader">Конструктор(ы)</h2>
+<a id="a4245e409c7347d1d671858962c2ca3b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4245e409c7347d1d671858962c2ca3b5">&#9670;&nbsp;</a></span>Time() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Time::Time </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Конструктор по умолчанию </p>
+<p>Конструктор <a class="el" href="class_time.html" title="Класс для работы со временем (часы, минуты, секунды)">Time</a> по умолчанию</p>
+<p>Создает объект <a class="el" href="class_time.html" title="Класс для работы со временем (часы, минуты, секунды)">Time</a> с нулевым временем (00:00:00) </p>
+
+</div>
+</div>
+<a id="a92491fd96ed1f4735d053080e3e47a32"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a92491fd96ed1f4735d053080e3e47a32">&#9670;&nbsp;</a></span>Time() <span class="overload">[2/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Time::Time </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>h</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>m</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>s</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Параметрический конструктор </p>
+<p>Параметрический конструктор <a class="el" href="class_time.html" title="Класс для работы со временем (часы, минуты, секунды)">Time</a>.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">h</td><td>Часы </td></tr>
+    <tr><td class="paramname">m</td><td>Минуты </td></tr>
+    <tr><td class="paramname">s</td><td>Секунды</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Автоматически нормализует время (переносит переполнения)</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">h</td><td>Часы </td></tr>
+    <tr><td class="paramname">m</td><td>Минуты <br  />
+ </td></tr>
+    <tr><td class="paramname">s</td><td>Секунды </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a63cfbd7b36e730a3a62388df19ef3c6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a63cfbd7b36e730a3a62388df19ef3c6c">&#9670;&nbsp;</a></span>Time() <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Time::Time </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_time.html">Time</a> &amp;&#160;</td>
+          <td class="paramname"><em>other</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Конструктор копирования </p>
+<p>Конструктор копирования <a class="el" href="class_time.html" title="Класс для работы со временем (часы, минуты, секунды)">Time</a>.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Объект для копирования </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a1e92dbe963fa3cdd6bea207680f5f6d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1e92dbe963fa3cdd6bea207680f5f6d1">&#9670;&nbsp;</a></span>~Time()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Time::~Time </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Деструктор </p>
+<p>Деструктор <a class="el" href="class_time.html" title="Класс для работы со временем (часы, минуты, секунды)">Time</a>. </p>
+
+</div>
+</div>
+<h2 class="groupheader">Методы</h2>
+<a id="a3fb722cf4d1a2b1e965f518be59be582"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3fb722cf4d1a2b1e965f518be59be582">&#9670;&nbsp;</a></span>getCount()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Time::getCount </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Получить количество созданных объектов <a class="el" href="class_time.html" title="Класс для работы со временем (часы, минуты, секунды)">Time</a>. </p>
+<p>Получить количество активных объектов <a class="el" href="class_time.html" title="Класс для работы со временем (часы, минуты, секунды)">Time</a>.</p>
+<dl class="section return"><dt>Возвращает</dt><dd>Количество активных объектов <a class="el" href="class_time.html" title="Класс для работы со временем (часы, минуты, секунды)">Time</a></dd>
+<dd>
+Количество объектов </dd></dl>
+
+</div>
+</div>
+<a id="a1306bae8b36616d83dbaaa3b5e3f6c25"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1306bae8b36616d83dbaaa3b5e3f6c25">&#9670;&nbsp;</a></span>getHours()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Time::getHours </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Возвращает часы </p>
+
+</div>
+</div>
+<a id="a06d35e6dcd19e0a1d335d24c24fe624c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a06d35e6dcd19e0a1d335d24c24fe624c">&#9670;&nbsp;</a></span>getMinutes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Time::getMinutes </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Возвращает минуты </p>
+
+</div>
+</div>
+<a id="a71e669726bfe6fc37aaf0b1eeaf9659c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a71e669726bfe6fc37aaf0b1eeaf9659c">&#9670;&nbsp;</a></span>getSeconds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Time::getSeconds </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Возвращает секунды </p>
+
+</div>
+</div>
+<a id="ac5c4c0faf1db19d9213f8755d4bb9f7a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac5c4c0faf1db19d9213f8755d4bb9f7a">&#9670;&nbsp;</a></span>operator!=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Time::operator!= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_time.html">Time</a> &amp;&#160;</td>
+          <td class="paramname"><em>other</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Не равно </p>
+<p>Оператор неравенства</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Время для сравнения </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true если времена не равны </dd></dl>
+
+</div>
+</div>
+<a id="acc7c3d913d26e9e05592feae2c3af32e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc7c3d913d26e9e05592feae2c3af32e">&#9670;&nbsp;</a></span>operator+()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_time.html">Time</a> Time::operator+ </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_time.html">Time</a> &amp;&#160;</td>
+          <td class="paramname"><em>other</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Сложение времени </p>
+<p>Оператор сложения времени</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Время для сложения </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Новый объект <a class="el" href="class_time.html" title="Класс для работы со временем (часы, минуты, секунды)">Time</a> с результатом </dd></dl>
+
+</div>
+</div>
+<a id="a55e7ec82d5f390aa1896084e25a0f5a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a55e7ec82d5f390aa1896084e25a0f5a5">&#9670;&nbsp;</a></span>operator++() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_time.html">Time</a> &amp; Time::operator++ </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Префиксный инкремент </p>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на измененный объект </dd></dl>
+
+</div>
+</div>
+<a id="a9d672dbfc01b4d7f7d5789640017dc37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9d672dbfc01b4d7f7d5789640017dc37">&#9670;&nbsp;</a></span>operator++() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_time.html">Time</a> Time::operator++ </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Постфиксный инкремент </p>
+<dl class="section return"><dt>Возвращает</dt><dd>Копия объекта до изменения </dd></dl>
+
+</div>
+</div>
+<a id="a8b4dbd2773e42130e0d1cf5eeca6f6d7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b4dbd2773e42130e0d1cf5eeca6f6d7">&#9670;&nbsp;</a></span>operator+=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_time.html">Time</a> &amp; Time::operator+= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_time.html">Time</a> &amp;&#160;</td>
+          <td class="paramname"><em>other</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Сложение с присваиванием </p>
+<p>Оператор сложения с присваиванием</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Время для добавления </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на измененный объект </dd></dl>
+
+</div>
+</div>
+<a id="a190a528ef979071753f32a8ae13a0e3f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a190a528ef979071753f32a8ae13a0e3f">&#9670;&nbsp;</a></span>operator-()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_time.html">Time</a> Time::operator- </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_time.html">Time</a> &amp;&#160;</td>
+          <td class="paramname"><em>other</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Вычитание времени </p>
+<p>Оператор вычитания времени</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Время для вычитания </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Новый объект <a class="el" href="class_time.html" title="Класс для работы со временем (часы, минуты, секунды)">Time</a> с результатом </dd></dl>
+
+</div>
+</div>
+<a id="aec3bc84a5b3337a828e3d493dea7a699"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec3bc84a5b3337a828e3d493dea7a699">&#9670;&nbsp;</a></span>operator--() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_time.html">Time</a> &amp; Time::operator-- </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Префиксный декремент </p>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на измененный объект </dd></dl>
+
+</div>
+</div>
+<a id="a85163ad1cd28df7cfdd827a013692424"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a85163ad1cd28df7cfdd827a013692424">&#9670;&nbsp;</a></span>operator--() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_time.html">Time</a> Time::operator-- </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Постфиксный декремент </p>
+<dl class="section return"><dt>Возвращает</dt><dd>Копия объекта до изменения </dd></dl>
+
+</div>
+</div>
+<a id="ad71b28abe6b00c8c1587e94ec945bbb8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad71b28abe6b00c8c1587e94ec945bbb8">&#9670;&nbsp;</a></span>operator-=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_time.html">Time</a> &amp; Time::operator-= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_time.html">Time</a> &amp;&#160;</td>
+          <td class="paramname"><em>other</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Вычитание с присваиванием </p>
+<p>Оператор вычитания с присваиванием</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Время для вычитания </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на измененный объект </dd></dl>
+
+</div>
+</div>
+<a id="a59a0b94a48a14950cca38b29c78c5ebd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59a0b94a48a14950cca38b29c78c5ebd">&#9670;&nbsp;</a></span>operator&lt;()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Time::operator&lt; </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_time.html">Time</a> &amp;&#160;</td>
+          <td class="paramname"><em>other</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Меньше </p>
+<p>Оператор "меньше".</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Время для сравнения </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true если текущее время меньше other </dd></dl>
+
+</div>
+</div>
+<a id="a429e31172b1abb3978c520abb1294b89"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a429e31172b1abb3978c520abb1294b89">&#9670;&nbsp;</a></span>operator&lt;=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Time::operator&lt;= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_time.html">Time</a> &amp;&#160;</td>
+          <td class="paramname"><em>other</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Меньше или равно </p>
+<p>Оператор "меньше или равно".</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Время для сравнения </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true если текущее время &lt;= other </dd></dl>
+
+</div>
+</div>
+<a id="a6641072fd269c2d810b98956f80dacd3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6641072fd269c2d810b98956f80dacd3">&#9670;&nbsp;</a></span>operator==()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Time::operator== </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_time.html">Time</a> &amp;&#160;</td>
+          <td class="paramname"><em>other</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Равно </p>
+<p>Оператор равенства</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Время для сравнения </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true если времена равны </dd></dl>
+
+</div>
+</div>
+<a id="a4838503f3fd5f3e0247f5776977e39a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4838503f3fd5f3e0247f5776977e39a7">&#9670;&nbsp;</a></span>operator&gt;()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Time::operator&gt; </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_time.html">Time</a> &amp;&#160;</td>
+          <td class="paramname"><em>other</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Больше </p>
+<p>Оператор "больше".</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Время для сравнения </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true если текущее время больше other </dd></dl>
+
+</div>
+</div>
+<a id="a5ba0751f4e73911d5c9e7cb03e79cde9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ba0751f4e73911d5c9e7cb03e79cde9">&#9670;&nbsp;</a></span>operator&gt;=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Time::operator&gt;= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_time.html">Time</a> &amp;&#160;</td>
+          <td class="paramname"><em>other</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Больше или равно </p>
+<p>Оператор "больше или равно".</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Время для сравнения </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true если текущее время &gt;= other </dd></dl>
+
+</div>
+</div>
+<a id="aded0696e52172d49b91e76d69cbcdb37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aded0696e52172d49b91e76d69cbcdb37">&#9670;&nbsp;</a></span>show()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Time::show </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Вывод времени в формате HH:MM:SS. </p>
+
+</div>
+</div>
+<h2 class="groupheader">Данные класса</h2>
+<a id="ace8aa767b0371d616eec6257150f712c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace8aa767b0371d616eec6257150f712c">&#9670;&nbsp;</a></span>count</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Time::count = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Счетчик созданных объектов <a class="el" href="class_time.html" title="Класс для работы со временем (часы, минуты, секунды)">Time</a>. </p>
+
+</div>
+</div>
+<a id="aa207ff7d820b4c32f22e1474a931b195"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa207ff7d820b4c32f22e1474a931b195">&#9670;&nbsp;</a></span>hours</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Time::hours</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Часы (0-23) </p>
+
+</div>
+</div>
+<a id="acdca8b13b904057dfec90b68f3092bc4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acdca8b13b904057dfec90b68f3092bc4">&#9670;&nbsp;</a></span>minutes</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Time::minutes</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Минуты (0-59) </p>
+
+</div>
+</div>
+<a id="a4eda0725cd2272762ceae3336ca07db6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4eda0725cd2272762ceae3336ca07db6">&#9670;&nbsp;</a></span>seconds</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Time::seconds</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Секунды (0-59) </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li><a class="el" href="_time_schedule_8h_source.html">TimeSchedule.h</a></li>
+<li><a class="el" href="main_8cpp.html">main.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="class_time.html">Time</a></li>
+    <li class="footer">Документация по Система управления расписанием. Последние изменения: Чт 6 Ноя 2025 08:31:37. Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+  </ul>
+</div>
+</body>
+</html>

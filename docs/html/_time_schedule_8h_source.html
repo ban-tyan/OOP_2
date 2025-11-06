@@ -1,0 +1,235 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.9.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Система управления расписанием: Исходный файл TimeSchedule.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">Система управления расписанием
+   &#160;<span id="projectnumber">1.0</span>
+   </div>
+   <div id="projectbrief">Программа для создания и управления расписанием событий</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.1 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "search",false,'Поиск','.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(document).ready(function(){initNavTree('_time_schedule_8h_source.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+<div class="header">
+  <div class="headertitle">
+<div class="title">TimeSchedule.h</div>  </div>
+</div><!--header-->
+<div class="contents">
+<a href="_time_schedule_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a name="l00001"></a><span class="lineno">    1</span>&#160; </div>
+<div class="line"><a name="l00008"></a><span class="lineno">    8</span>&#160;<span class="preprocessor"> #ifndef TIMESCHEDULE_H</span></div>
+<div class="line"><a name="l00009"></a><span class="lineno">    9</span>&#160;<span class="preprocessor"> #define TIMESCHEDULE_H</span></div>
+<div class="line"><a name="l00010"></a><span class="lineno">   10</span>&#160; </div>
+<div class="line"><a name="l00011"></a><span class="lineno">   11</span>&#160;<span class="preprocessor"> #include &lt;iostream&gt;</span></div>
+<div class="line"><a name="l00012"></a><span class="lineno">   12</span>&#160;<span class="preprocessor"> #include &lt;string&gt;</span></div>
+<div class="line"><a name="l00013"></a><span class="lineno">   13</span>&#160;<span class="preprocessor"> #include &lt;vector&gt;</span></div>
+<div class="line"><a name="l00014"></a><span class="lineno">   14</span>&#160; </div>
+<div class="line"><a name="l00022"></a><span class="lineno"><a class="line" href="class_time.html">   22</a></span>&#160; <span class="keyword">class </span><a class="code" href="class_time.html">Time</a> {</div>
+<div class="line"><a name="l00023"></a><span class="lineno">   23</span>&#160; <span class="keyword">private</span>:</div>
+<div class="line"><a name="l00024"></a><span class="lineno"><a class="line" href="class_time.html#aa207ff7d820b4c32f22e1474a931b195">   24</a></span>&#160;     <span class="keywordtype">int</span> <a class="code" href="class_time.html#aa207ff7d820b4c32f22e1474a931b195">hours</a>;      </div>
+<div class="line"><a name="l00025"></a><span class="lineno"><a class="line" href="class_time.html#acdca8b13b904057dfec90b68f3092bc4">   25</a></span>&#160;     <span class="keywordtype">int</span> <a class="code" href="class_time.html#acdca8b13b904057dfec90b68f3092bc4">minutes</a>;    </div>
+<div class="line"><a name="l00026"></a><span class="lineno"><a class="line" href="class_time.html#a4eda0725cd2272762ceae3336ca07db6">   26</a></span>&#160;     <span class="keywordtype">int</span> <a class="code" href="class_time.html#a4eda0725cd2272762ceae3336ca07db6">seconds</a>;    </div>
+<div class="line"><a name="l00027"></a><span class="lineno">   27</span>&#160;     </div>
+<div class="line"><a name="l00028"></a><span class="lineno"><a class="line" href="class_time.html#ace8aa767b0371d616eec6257150f712c">   28</a></span>&#160;     <span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code" href="class_time.html#ace8aa767b0371d616eec6257150f712c">count</a>; </div>
+<div class="line"><a name="l00029"></a><span class="lineno">   29</span>&#160; </div>
+<div class="line"><a name="l00030"></a><span class="lineno">   30</span>&#160; <span class="keyword">public</span>:</div>
+<div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160;     <a class="code" href="class_time.html#a4245e409c7347d1d671858962c2ca3b5">Time</a>();</div>
+<div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160;     </div>
+<div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;     <a class="code" href="class_time.html#a4245e409c7347d1d671858962c2ca3b5">Time</a>(<span class="keywordtype">int</span> h, <span class="keywordtype">int</span> m, <span class="keywordtype">int</span> s);</div>
+<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;     </div>
+<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;     <a class="code" href="class_time.html#a4245e409c7347d1d671858962c2ca3b5">Time</a>(<span class="keyword">const</span> <a class="code" href="class_time.html">Time</a>&amp; other);</div>
+<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;     </div>
+<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;     <a class="code" href="class_time.html#a1e92dbe963fa3cdd6bea207680f5f6d1">~Time</a>();</div>
+<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;     </div>
+<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;     <span class="comment">// Геттеры</span></div>
+<div class="line"><a name="l00060"></a><span class="lineno"><a class="line" href="class_time.html#a1306bae8b36616d83dbaaa3b5e3f6c25">   60</a></span>&#160;     <span class="keywordtype">int</span> <a class="code" href="class_time.html#a1306bae8b36616d83dbaaa3b5e3f6c25">getHours</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code" href="class_time.html#aa207ff7d820b4c32f22e1474a931b195">hours</a>; }   </div>
+<div class="line"><a name="l00061"></a><span class="lineno"><a class="line" href="class_time.html#a06d35e6dcd19e0a1d335d24c24fe624c">   61</a></span>&#160;     <span class="keywordtype">int</span> <a class="code" href="class_time.html#a06d35e6dcd19e0a1d335d24c24fe624c">getMinutes</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code" href="class_time.html#acdca8b13b904057dfec90b68f3092bc4">minutes</a>; } </div>
+<div class="line"><a name="l00062"></a><span class="lineno"><a class="line" href="class_time.html#a71e669726bfe6fc37aaf0b1eeaf9659c">   62</a></span>&#160;     <span class="keywordtype">int</span> <a class="code" href="class_time.html#a71e669726bfe6fc37aaf0b1eeaf9659c">getSeconds</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code" href="class_time.html#a4eda0725cd2272762ceae3336ca07db6">seconds</a>; } </div>
+<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;     </div>
+<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;     <span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code" href="class_time.html#a3fb722cf4d1a2b1e965f518be59be582">getCount</a>();</div>
+<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;     </div>
+<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;     <span class="comment">// Операторы инкремента/декремента</span></div>
+<div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;     <a class="code" href="class_time.html">Time</a>&amp; <a class="code" href="class_time.html#a55e7ec82d5f390aa1896084e25a0f5a5">operator++</a>();    </div>
+<div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160;     <a class="code" href="class_time.html">Time</a> <a class="code" href="class_time.html#a55e7ec82d5f390aa1896084e25a0f5a5">operator++</a>(<span class="keywordtype">int</span>);  </div>
+<div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160;     <a class="code" href="class_time.html">Time</a>&amp; <a class="code" href="class_time.html#aec3bc84a5b3337a828e3d493dea7a699">operator--</a>();    </div>
+<div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;     <a class="code" href="class_time.html">Time</a> <a class="code" href="class_time.html#aec3bc84a5b3337a828e3d493dea7a699">operator--</a>(<span class="keywordtype">int</span>);  </div>
+<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;     </div>
+<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;     <span class="comment">// Составные операторы присваивания</span></div>
+<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;     <a class="code" href="class_time.html">Time</a>&amp; <a class="code" href="class_time.html#a8b4dbd2773e42130e0d1cf5eeca6f6d7">operator+=</a>(<span class="keyword">const</span> <a class="code" href="class_time.html">Time</a>&amp; other); </div>
+<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;     <a class="code" href="class_time.html">Time</a>&amp; <a class="code" href="class_time.html#ad71b28abe6b00c8c1587e94ec945bbb8">operator-=</a>(<span class="keyword">const</span> <a class="code" href="class_time.html">Time</a>&amp; other); </div>
+<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;     </div>
+<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;     <span class="comment">// Бинарные арифметические операторы</span></div>
+<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;     <a class="code" href="class_time.html">Time</a> <a class="code" href="class_time.html#acc7c3d913d26e9e05592feae2c3af32e">operator+</a>(<span class="keyword">const</span> <a class="code" href="class_time.html">Time</a>&amp; other) <span class="keyword">const</span>; </div>
+<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;     <a class="code" href="class_time.html">Time</a> <a class="code" href="class_time.html#a190a528ef979071753f32a8ae13a0e3f">operator-</a>(<span class="keyword">const</span> <a class="code" href="class_time.html">Time</a>&amp; other) <span class="keyword">const</span>; </div>
+<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;     </div>
+<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;     <span class="comment">// Операторы сравнения</span></div>
+<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;     <span class="keywordtype">bool</span> <a class="code" href="class_time.html#a59a0b94a48a14950cca38b29c78c5ebd">operator&lt;</a>(<span class="keyword">const</span> <a class="code" href="class_time.html">Time</a>&amp; other) <span class="keyword">const</span>;  </div>
+<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;     <span class="keywordtype">bool</span> <a class="code" href="class_time.html#a4838503f3fd5f3e0247f5776977e39a7">operator&gt;</a>(<span class="keyword">const</span> <a class="code" href="class_time.html">Time</a>&amp; other) <span class="keyword">const</span>;  </div>
+<div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;     <span class="keywordtype">bool</span> <a class="code" href="class_time.html#a429e31172b1abb3978c520abb1294b89">operator&lt;=</a>(<span class="keyword">const</span> <a class="code" href="class_time.html">Time</a>&amp; other) <span class="keyword">const</span>; </div>
+<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;     <span class="keywordtype">bool</span> <a class="code" href="class_time.html#a5ba0751f4e73911d5c9e7cb03e79cde9">operator&gt;=</a>(<span class="keyword">const</span> <a class="code" href="class_time.html">Time</a>&amp; other) <span class="keyword">const</span>; </div>
+<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;     <span class="keywordtype">bool</span> <a class="code" href="class_time.html#a6641072fd269c2d810b98956f80dacd3">operator==</a>(<span class="keyword">const</span> <a class="code" href="class_time.html">Time</a>&amp; other) <span class="keyword">const</span>; </div>
+<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;     <span class="keywordtype">bool</span> <a class="code" href="class_time.html#ac5c4c0faf1db19d9213f8755d4bb9f7a">operator!=</a>(<span class="keyword">const</span> <a class="code" href="class_time.html">Time</a>&amp; other) <span class="keyword">const</span>; </div>
+<div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;     </div>
+<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;     <span class="keywordtype">void</span> <a class="code" href="class_time.html#aded0696e52172d49b91e76d69cbcdb37">show</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160; };</div>
+<div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160; </div>
+<div class="line"><a name="l00104"></a><span class="lineno"><a class="line" href="class_event.html">  104</a></span>&#160; <span class="keyword">class </span><a class="code" href="class_event.html">Event</a> {</div>
+<div class="line"><a name="l00105"></a><span class="lineno">  105</span>&#160; <span class="keyword">private</span>:</div>
+<div class="line"><a name="l00106"></a><span class="lineno"><a class="line" href="class_event.html#ae116bf76fb01a92e000579a5a0d6f35c">  106</a></span>&#160;     std::string <a class="code" href="class_event.html#ae116bf76fb01a92e000579a5a0d6f35c">name</a>; </div>
+<div class="line"><a name="l00107"></a><span class="lineno"><a class="line" href="class_event.html#afbf2d936571ffd5fef0e6d0987c5b61d">  107</a></span>&#160;     <a class="code" href="class_time.html">Time</a> <a class="code" href="class_event.html#afbf2d936571ffd5fef0e6d0987c5b61d">start</a>;       </div>
+<div class="line"><a name="l00108"></a><span class="lineno"><a class="line" href="class_event.html#abfb1d6691b8f38eb2ce5240f823340bd">  108</a></span>&#160;     <a class="code" href="class_time.html">Time</a> <a class="code" href="class_event.html#abfb1d6691b8f38eb2ce5240f823340bd">end</a>;         </div>
+<div class="line"><a name="l00109"></a><span class="lineno"><a class="line" href="class_event.html#a3667a4f3c3637de9d8415d31c81644b7">  109</a></span>&#160;     <a class="code" href="class_time.html">Time</a> <a class="code" href="class_event.html#a3667a4f3c3637de9d8415d31c81644b7">duration</a>;    </div>
+<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160; </div>
+<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160; <span class="keyword">public</span>:</div>
+<div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;     <a class="code" href="class_event.html#a3380b6acf1e84d4eed1c0d597788e210">Event</a>(std::string eventName, <a class="code" href="class_time.html">Time</a> startTime, <a class="code" href="class_time.html">Time</a> endTime);</div>
+<div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;     </div>
+<div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;     <span class="keywordtype">void</span> <a class="code" href="class_event.html#a36bf29764425129410ffd4bd0f2cd09a">showInfo</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a name="l00126"></a><span class="lineno">  126</span>&#160;     </div>
+<div class="line"><a name="l00127"></a><span class="lineno">  127</span>&#160;     <span class="comment">// Геттеры</span></div>
+<div class="line"><a name="l00128"></a><span class="lineno"><a class="line" href="class_event.html#a36453ab5a21b660a61f2a0369e2689e8">  128</a></span>&#160;     std::string <a class="code" href="class_event.html#a36453ab5a21b660a61f2a0369e2689e8">getName</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code" href="class_event.html#ae116bf76fb01a92e000579a5a0d6f35c">name</a>; } </div>
+<div class="line"><a name="l00129"></a><span class="lineno"><a class="line" href="class_event.html#a55e1c9b9f6ff575a5f143e069cb0d4c0">  129</a></span>&#160;     <a class="code" href="class_time.html">Time</a> <a class="code" href="class_event.html#a55e1c9b9f6ff575a5f143e069cb0d4c0">getStart</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code" href="class_event.html#afbf2d936571ffd5fef0e6d0987c5b61d">start</a>; }      </div>
+<div class="line"><a name="l00130"></a><span class="lineno"><a class="line" href="class_event.html#ad1548d4a983891f9ba1e496b0eb70902">  130</a></span>&#160;     <a class="code" href="class_time.html">Time</a> <a class="code" href="class_event.html#ad1548d4a983891f9ba1e496b0eb70902">getEnd</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code" href="class_event.html#abfb1d6691b8f38eb2ce5240f823340bd">end</a>; }          </div>
+<div class="line"><a name="l00131"></a><span class="lineno"><a class="line" href="class_event.html#ab1abe1883de8fd866b1fec4230eed82d">  131</a></span>&#160;     <a class="code" href="class_time.html">Time</a> <a class="code" href="class_event.html#ab1abe1883de8fd866b1fec4230eed82d">getDuration</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code" href="class_event.html#a3667a4f3c3637de9d8415d31c81644b7">duration</a>; } </div>
+<div class="line"><a name="l00132"></a><span class="lineno">  132</span>&#160; };</div>
+<div class="line"><a name="l00133"></a><span class="lineno">  133</span>&#160; </div>
+<div class="line"><a name="l00141"></a><span class="lineno"><a class="line" href="class_schedule.html">  141</a></span>&#160; <span class="keyword">class </span><a class="code" href="class_schedule.html">Schedule</a> {</div>
+<div class="line"><a name="l00142"></a><span class="lineno">  142</span>&#160; <span class="keyword">private</span>:</div>
+<div class="line"><a name="l00143"></a><span class="lineno"><a class="line" href="class_schedule.html#af25120b7bc4e61d7f5820c427a909686">  143</a></span>&#160;     std::vector&lt;Event&gt; <a class="code" href="class_schedule.html#af25120b7bc4e61d7f5820c427a909686">events</a>; </div>
+<div class="line"><a name="l00144"></a><span class="lineno">  144</span>&#160; </div>
+<div class="line"><a name="l00145"></a><span class="lineno">  145</span>&#160; <span class="keyword">public</span>:</div>
+<div class="line"><a name="l00150"></a><span class="lineno">  150</span>&#160;     <span class="keywordtype">void</span> <a class="code" href="class_schedule.html#ad054dd71676b963cf7d23a0c2eb3dec0">addEvent</a>(<span class="keyword">const</span> <a class="code" href="class_event.html">Event</a>&amp; event);</div>
+<div class="line"><a name="l00151"></a><span class="lineno">  151</span>&#160;     </div>
+<div class="line"><a name="l00155"></a><span class="lineno">  155</span>&#160;     <span class="keywordtype">void</span> <a class="code" href="class_schedule.html#a48f69112bcf7324f0ab4b3b2a917ae55">showAll</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a name="l00156"></a><span class="lineno">  156</span>&#160;     </div>
+<div class="line"><a name="l00160"></a><span class="lineno">  160</span>&#160;     <span class="keywordtype">void</span> <a class="code" href="class_schedule.html#aa94b33ccedaa82177f6a78b3fe646446">clear</a>();</div>
+<div class="line"><a name="l00161"></a><span class="lineno">  161</span>&#160;     </div>
+<div class="line"><a name="l00166"></a><span class="lineno"><a class="line" href="class_schedule.html#ad8ea18cfe537ae72e3232eb5b6beb984">  166</a></span>&#160;     <span class="keywordtype">int</span> <a class="code" href="class_schedule.html#ad8ea18cfe537ae72e3232eb5b6beb984">getCount</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code" href="class_schedule.html#af25120b7bc4e61d7f5820c427a909686">events</a>.size(); }</div>
+<div class="line"><a name="l00167"></a><span class="lineno">  167</span>&#160;     </div>
+<div class="line"><a name="l00173"></a><span class="lineno"><a class="line" href="class_schedule.html#a62315f37486ae6743eb0bbf2a5896fc8">  173</a></span>&#160;     <a class="code" href="class_event.html">Event</a>&amp; <a class="code" href="class_schedule.html#a62315f37486ae6743eb0bbf2a5896fc8">getEvent</a>(<span class="keywordtype">int</span> index) { <span class="keywordflow">return</span> <a class="code" href="class_schedule.html#af25120b7bc4e61d7f5820c427a909686">events</a>[index]; }</div>
+<div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160; };</div>
+<div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160; </div>
+<div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160;<span class="preprocessor"> #endif</span></div>
+<div class="ttc" id="aclass_event_html"><div class="ttname"><a href="class_event.html">Event</a></div><div class="ttdoc">Класс для представления события с временными интервалами</div><div class="ttdef"><b>Definition:</b> TimeSchedule.h:104</div></div>
+<div class="ttc" id="aclass_event_html_a3380b6acf1e84d4eed1c0d597788e210"><div class="ttname"><a href="class_event.html#a3380b6acf1e84d4eed1c0d597788e210">Event::Event</a></div><div class="ttdeci">Event(std::string eventName, Time startTime, Time endTime)</div><div class="ttdoc">Конструктор события</div><div class="ttdef"><b>Definition:</b> main.cpp:282</div></div>
+<div class="ttc" id="aclass_event_html_a36453ab5a21b660a61f2a0369e2689e8"><div class="ttname"><a href="class_event.html#a36453ab5a21b660a61f2a0369e2689e8">Event::getName</a></div><div class="ttdeci">std::string getName() const</div><div class="ttdoc">Получить название</div><div class="ttdef"><b>Definition:</b> TimeSchedule.h:128</div></div>
+<div class="ttc" id="aclass_event_html_a3667a4f3c3637de9d8415d31c81644b7"><div class="ttname"><a href="class_event.html#a3667a4f3c3637de9d8415d31c81644b7">Event::duration</a></div><div class="ttdeci">Time duration</div><div class="ttdoc">Длительность события (вычисляется автоматически)</div><div class="ttdef"><b>Definition:</b> TimeSchedule.h:109</div></div>
+<div class="ttc" id="aclass_event_html_a36bf29764425129410ffd4bd0f2cd09a"><div class="ttname"><a href="class_event.html#a36bf29764425129410ffd4bd0f2cd09a">Event::showInfo</a></div><div class="ttdeci">void showInfo() const</div><div class="ttdoc">Вывод информации о событии</div><div class="ttdef"><b>Definition:</b> main.cpp:289</div></div>
+<div class="ttc" id="aclass_event_html_a55e1c9b9f6ff575a5f143e069cb0d4c0"><div class="ttname"><a href="class_event.html#a55e1c9b9f6ff575a5f143e069cb0d4c0">Event::getStart</a></div><div class="ttdeci">Time getStart() const</div><div class="ttdoc">Получить время начала</div><div class="ttdef"><b>Definition:</b> TimeSchedule.h:129</div></div>
+<div class="ttc" id="aclass_event_html_ab1abe1883de8fd866b1fec4230eed82d"><div class="ttname"><a href="class_event.html#ab1abe1883de8fd866b1fec4230eed82d">Event::getDuration</a></div><div class="ttdeci">Time getDuration() const</div><div class="ttdoc">Получить длительность</div><div class="ttdef"><b>Definition:</b> TimeSchedule.h:131</div></div>
+<div class="ttc" id="aclass_event_html_abfb1d6691b8f38eb2ce5240f823340bd"><div class="ttname"><a href="class_event.html#abfb1d6691b8f38eb2ce5240f823340bd">Event::end</a></div><div class="ttdeci">Time end</div><div class="ttdoc">Время окончания события</div><div class="ttdef"><b>Definition:</b> TimeSchedule.h:108</div></div>
+<div class="ttc" id="aclass_event_html_ad1548d4a983891f9ba1e496b0eb70902"><div class="ttname"><a href="class_event.html#ad1548d4a983891f9ba1e496b0eb70902">Event::getEnd</a></div><div class="ttdeci">Time getEnd() const</div><div class="ttdoc">Получить время окончания</div><div class="ttdef"><b>Definition:</b> TimeSchedule.h:130</div></div>
+<div class="ttc" id="aclass_event_html_ae116bf76fb01a92e000579a5a0d6f35c"><div class="ttname"><a href="class_event.html#ae116bf76fb01a92e000579a5a0d6f35c">Event::name</a></div><div class="ttdeci">std::string name</div><div class="ttdoc">Название события</div><div class="ttdef"><b>Definition:</b> TimeSchedule.h:106</div></div>
+<div class="ttc" id="aclass_event_html_afbf2d936571ffd5fef0e6d0987c5b61d"><div class="ttname"><a href="class_event.html#afbf2d936571ffd5fef0e6d0987c5b61d">Event::start</a></div><div class="ttdeci">Time start</div><div class="ttdoc">Время начала события</div><div class="ttdef"><b>Definition:</b> TimeSchedule.h:107</div></div>
+<div class="ttc" id="aclass_schedule_html"><div class="ttname"><a href="class_schedule.html">Schedule</a></div><div class="ttdoc">Класс для управления расписанием событий</div><div class="ttdef"><b>Definition:</b> TimeSchedule.h:141</div></div>
+<div class="ttc" id="aclass_schedule_html_a48f69112bcf7324f0ab4b3b2a917ae55"><div class="ttname"><a href="class_schedule.html#a48f69112bcf7324f0ab4b3b2a917ae55">Schedule::showAll</a></div><div class="ttdeci">void showAll() const</div><div class="ttdoc">Показать все события расписания</div><div class="ttdef"><b>Definition:</b> main.cpp:310</div></div>
+<div class="ttc" id="aclass_schedule_html_a62315f37486ae6743eb0bbf2a5896fc8"><div class="ttname"><a href="class_schedule.html#a62315f37486ae6743eb0bbf2a5896fc8">Schedule::getEvent</a></div><div class="ttdeci">Event &amp; getEvent(int index)</div><div class="ttdoc">Получить событие по индексу</div><div class="ttdef"><b>Definition:</b> TimeSchedule.h:173</div></div>
+<div class="ttc" id="aclass_schedule_html_aa94b33ccedaa82177f6a78b3fe646446"><div class="ttname"><a href="class_schedule.html#aa94b33ccedaa82177f6a78b3fe646446">Schedule::clear</a></div><div class="ttdeci">void clear()</div><div class="ttdoc">Очистить расписание</div><div class="ttdef"><b>Definition:</b> main.cpp:326</div></div>
+<div class="ttc" id="aclass_schedule_html_ad054dd71676b963cf7d23a0c2eb3dec0"><div class="ttname"><a href="class_schedule.html#ad054dd71676b963cf7d23a0c2eb3dec0">Schedule::addEvent</a></div><div class="ttdeci">void addEvent(const Event &amp;event)</div><div class="ttdoc">Добавить событие в расписание</div><div class="ttdef"><b>Definition:</b> main.cpp:303</div></div>
+<div class="ttc" id="aclass_schedule_html_ad8ea18cfe537ae72e3232eb5b6beb984"><div class="ttname"><a href="class_schedule.html#ad8ea18cfe537ae72e3232eb5b6beb984">Schedule::getCount</a></div><div class="ttdeci">int getCount() const</div><div class="ttdoc">Получить количество событий в расписании</div><div class="ttdef"><b>Definition:</b> TimeSchedule.h:166</div></div>
+<div class="ttc" id="aclass_schedule_html_af25120b7bc4e61d7f5820c427a909686"><div class="ttname"><a href="class_schedule.html#af25120b7bc4e61d7f5820c427a909686">Schedule::events</a></div><div class="ttdeci">std::vector&lt; Event &gt; events</div><div class="ttdoc">Вектор событий расписания</div><div class="ttdef"><b>Definition:</b> TimeSchedule.h:143</div></div>
+<div class="ttc" id="aclass_time_html"><div class="ttname"><a href="class_time.html">Time</a></div><div class="ttdoc">Класс для работы со временем (часы, минуты, секунды)</div><div class="ttdef"><b>Definition:</b> TimeSchedule.h:22</div></div>
+<div class="ttc" id="aclass_time_html_a06d35e6dcd19e0a1d335d24c24fe624c"><div class="ttname"><a href="class_time.html#a06d35e6dcd19e0a1d335d24c24fe624c">Time::getMinutes</a></div><div class="ttdeci">int getMinutes() const</div><div class="ttdoc">Возвращает минуты</div><div class="ttdef"><b>Definition:</b> TimeSchedule.h:61</div></div>
+<div class="ttc" id="aclass_time_html_a1306bae8b36616d83dbaaa3b5e3f6c25"><div class="ttname"><a href="class_time.html#a1306bae8b36616d83dbaaa3b5e3f6c25">Time::getHours</a></div><div class="ttdeci">int getHours() const</div><div class="ttdoc">Возвращает часы</div><div class="ttdef"><b>Definition:</b> TimeSchedule.h:60</div></div>
+<div class="ttc" id="aclass_time_html_a190a528ef979071753f32a8ae13a0e3f"><div class="ttname"><a href="class_time.html#a190a528ef979071753f32a8ae13a0e3f">Time::operator-</a></div><div class="ttdeci">Time operator-(const Time &amp;other) const</div><div class="ttdoc">Вычитание времени</div><div class="ttdef"><b>Definition:</b> main.cpp:205</div></div>
+<div class="ttc" id="aclass_time_html_a1e92dbe963fa3cdd6bea207680f5f6d1"><div class="ttname"><a href="class_time.html#a1e92dbe963fa3cdd6bea207680f5f6d1">Time::~Time</a></div><div class="ttdeci">~Time()</div><div class="ttdoc">Деструктор</div><div class="ttdef"><b>Definition:</b> main.cpp:56</div></div>
+<div class="ttc" id="aclass_time_html_a3fb722cf4d1a2b1e965f518be59be582"><div class="ttname"><a href="class_time.html#a3fb722cf4d1a2b1e965f518be59be582">Time::getCount</a></div><div class="ttdeci">static int getCount()</div><div class="ttdoc">Получить количество созданных объектов Time.</div><div class="ttdef"><b>Definition:</b> main.cpp:64</div></div>
+<div class="ttc" id="aclass_time_html_a4245e409c7347d1d671858962c2ca3b5"><div class="ttname"><a href="class_time.html#a4245e409c7347d1d671858962c2ca3b5">Time::Time</a></div><div class="ttdeci">Time()</div><div class="ttdoc">Конструктор по умолчанию</div><div class="ttdef"><b>Definition:</b> main.cpp:22</div></div>
+<div class="ttc" id="aclass_time_html_a429e31172b1abb3978c520abb1294b89"><div class="ttname"><a href="class_time.html#a429e31172b1abb3978c520abb1294b89">Time::operator&lt;=</a></div><div class="ttdeci">bool operator&lt;=(const Time &amp;other) const</div><div class="ttdoc">Меньше или равно</div><div class="ttdef"><b>Definition:</b> main.cpp:236</div></div>
+<div class="ttc" id="aclass_time_html_a4838503f3fd5f3e0247f5776977e39a7"><div class="ttname"><a href="class_time.html#a4838503f3fd5f3e0247f5776977e39a7">Time::operator&gt;</a></div><div class="ttdeci">bool operator&gt;(const Time &amp;other) const</div><div class="ttdoc">Больше</div><div class="ttdef"><b>Definition:</b> main.cpp:227</div></div>
+<div class="ttc" id="aclass_time_html_a4eda0725cd2272762ceae3336ca07db6"><div class="ttname"><a href="class_time.html#a4eda0725cd2272762ceae3336ca07db6">Time::seconds</a></div><div class="ttdeci">int seconds</div><div class="ttdoc">Секунды (0-59)</div><div class="ttdef"><b>Definition:</b> TimeSchedule.h:26</div></div>
+<div class="ttc" id="aclass_time_html_a55e7ec82d5f390aa1896084e25a0f5a5"><div class="ttname"><a href="class_time.html#a55e7ec82d5f390aa1896084e25a0f5a5">Time::operator++</a></div><div class="ttdeci">Time &amp; operator++()</div><div class="ttdoc">Префиксный инкремент</div><div class="ttdef"><b>Definition:</b> main.cpp:72</div></div>
+<div class="ttc" id="aclass_time_html_a59a0b94a48a14950cca38b29c78c5ebd"><div class="ttname"><a href="class_time.html#a59a0b94a48a14950cca38b29c78c5ebd">Time::operator&lt;</a></div><div class="ttdeci">bool operator&lt;(const Time &amp;other) const</div><div class="ttdoc">Меньше</div><div class="ttdef"><b>Definition:</b> main.cpp:216</div></div>
+<div class="ttc" id="aclass_time_html_a5ba0751f4e73911d5c9e7cb03e79cde9"><div class="ttname"><a href="class_time.html#a5ba0751f4e73911d5c9e7cb03e79cde9">Time::operator&gt;=</a></div><div class="ttdeci">bool operator&gt;=(const Time &amp;other) const</div><div class="ttdoc">Больше или равно</div><div class="ttdef"><b>Definition:</b> main.cpp:245</div></div>
+<div class="ttc" id="aclass_time_html_a6641072fd269c2d810b98956f80dacd3"><div class="ttname"><a href="class_time.html#a6641072fd269c2d810b98956f80dacd3">Time::operator==</a></div><div class="ttdeci">bool operator==(const Time &amp;other) const</div><div class="ttdoc">Равно</div><div class="ttdef"><b>Definition:</b> main.cpp:254</div></div>
+<div class="ttc" id="aclass_time_html_a71e669726bfe6fc37aaf0b1eeaf9659c"><div class="ttname"><a href="class_time.html#a71e669726bfe6fc37aaf0b1eeaf9659c">Time::getSeconds</a></div><div class="ttdeci">int getSeconds() const</div><div class="ttdoc">Возвращает секунды</div><div class="ttdef"><b>Definition:</b> TimeSchedule.h:62</div></div>
+<div class="ttc" id="aclass_time_html_a8b4dbd2773e42130e0d1cf5eeca6f6d7"><div class="ttname"><a href="class_time.html#a8b4dbd2773e42130e0d1cf5eeca6f6d7">Time::operator+=</a></div><div class="ttdeci">Time &amp; operator+=(const Time &amp;other)</div><div class="ttdoc">Сложение с присваиванием</div><div class="ttdef"><b>Definition:</b> main.cpp:145</div></div>
+<div class="ttc" id="aclass_time_html_aa207ff7d820b4c32f22e1474a931b195"><div class="ttname"><a href="class_time.html#aa207ff7d820b4c32f22e1474a931b195">Time::hours</a></div><div class="ttdeci">int hours</div><div class="ttdoc">Часы (0-23)</div><div class="ttdef"><b>Definition:</b> TimeSchedule.h:24</div></div>
+<div class="ttc" id="aclass_time_html_ac5c4c0faf1db19d9213f8755d4bb9f7a"><div class="ttname"><a href="class_time.html#ac5c4c0faf1db19d9213f8755d4bb9f7a">Time::operator!=</a></div><div class="ttdeci">bool operator!=(const Time &amp;other) const</div><div class="ttdoc">Не равно</div><div class="ttdef"><b>Definition:</b> main.cpp:263</div></div>
+<div class="ttc" id="aclass_time_html_acc7c3d913d26e9e05592feae2c3af32e"><div class="ttname"><a href="class_time.html#acc7c3d913d26e9e05592feae2c3af32e">Time::operator+</a></div><div class="ttdeci">Time operator+(const Time &amp;other) const</div><div class="ttdoc">Сложение времени</div><div class="ttdef"><b>Definition:</b> main.cpp:194</div></div>
+<div class="ttc" id="aclass_time_html_acdca8b13b904057dfec90b68f3092bc4"><div class="ttname"><a href="class_time.html#acdca8b13b904057dfec90b68f3092bc4">Time::minutes</a></div><div class="ttdeci">int minutes</div><div class="ttdoc">Минуты (0-59)</div><div class="ttdef"><b>Definition:</b> TimeSchedule.h:25</div></div>
+<div class="ttc" id="aclass_time_html_ace8aa767b0371d616eec6257150f712c"><div class="ttname"><a href="class_time.html#ace8aa767b0371d616eec6257150f712c">Time::count</a></div><div class="ttdeci">static int count</div><div class="ttdoc">Счетчик созданных объектов Time.</div><div class="ttdef"><b>Definition:</b> TimeSchedule.h:28</div></div>
+<div class="ttc" id="aclass_time_html_ad71b28abe6b00c8c1587e94ec945bbb8"><div class="ttname"><a href="class_time.html#ad71b28abe6b00c8c1587e94ec945bbb8">Time::operator-=</a></div><div class="ttdeci">Time &amp; operator-=(const Time &amp;other)</div><div class="ttdoc">Вычитание с присваиванием</div><div class="ttdef"><b>Definition:</b> main.cpp:168</div></div>
+<div class="ttc" id="aclass_time_html_aded0696e52172d49b91e76d69cbcdb37"><div class="ttname"><a href="class_time.html#aded0696e52172d49b91e76d69cbcdb37">Time::show</a></div><div class="ttdeci">void show() const</div><div class="ttdoc">Вывод времени в формате HH:MM:SS.</div><div class="ttdef"><b>Definition:</b> main.cpp:270</div></div>
+<div class="ttc" id="aclass_time_html_aec3bc84a5b3337a828e3d493dea7a699"><div class="ttname"><a href="class_time.html#aec3bc84a5b3337a828e3d493dea7a699">Time::operator--</a></div><div class="ttdeci">Time &amp; operator--()</div><div class="ttdoc">Префиксный декремент</div><div class="ttdef"><b>Definition:</b> main.cpp:107</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="_time_schedule_8h.html">TimeSchedule.h</a></li>
+    <li class="footer">Документация по Система управления расписанием. Последние изменения: Чт 6 Ноя 2025 08:31:37. Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,438 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.9.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Система управления расписанием: Класс Event</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">Система управления расписанием
+   &#160;<span id="projectnumber">1.0</span>
+   </div>
+   <div id="projectbrief">Программа для создания и управления расписанием событий</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.1 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "search",false,'Поиск','.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(document).ready(function(){initNavTree('class_event.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="class_event-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle">
+<div class="title">Класс Event</div>  </div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс для представления события с временными интервалами  
+ <a href="class_event.html#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_time_schedule_8h_source.html">TimeSchedule.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф связей класса Event:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_event__coll__graph.png" border="0" usemap="#a_event_coll__map" alt="Collaboration graph"/></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">см. легенду</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a3380b6acf1e84d4eed1c0d597788e210"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_event.html#a3380b6acf1e84d4eed1c0d597788e210">Event</a> (std::string eventName, <a class="el" href="class_time.html">Time</a> startTime, <a class="el" href="class_time.html">Time</a> endTime)</td></tr>
+<tr class="memdesc:a3380b6acf1e84d4eed1c0d597788e210"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор события  <a href="class_event.html#a3380b6acf1e84d4eed1c0d597788e210">Подробнее...</a><br /></td></tr>
+<tr class="separator:a3380b6acf1e84d4eed1c0d597788e210"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a36bf29764425129410ffd4bd0f2cd09a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_event.html#a36bf29764425129410ffd4bd0f2cd09a">showInfo</a> () const</td></tr>
+<tr class="memdesc:a36bf29764425129410ffd4bd0f2cd09a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вывод информации о событии  <a href="class_event.html#a36bf29764425129410ffd4bd0f2cd09a">Подробнее...</a><br /></td></tr>
+<tr class="separator:a36bf29764425129410ffd4bd0f2cd09a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a36453ab5a21b660a61f2a0369e2689e8"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_event.html#a36453ab5a21b660a61f2a0369e2689e8">getName</a> () const</td></tr>
+<tr class="memdesc:a36453ab5a21b660a61f2a0369e2689e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить название  <a href="class_event.html#a36453ab5a21b660a61f2a0369e2689e8">Подробнее...</a><br /></td></tr>
+<tr class="separator:a36453ab5a21b660a61f2a0369e2689e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a55e1c9b9f6ff575a5f143e069cb0d4c0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_time.html">Time</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_event.html#a55e1c9b9f6ff575a5f143e069cb0d4c0">getStart</a> () const</td></tr>
+<tr class="memdesc:a55e1c9b9f6ff575a5f143e069cb0d4c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить время начала  <a href="class_event.html#a55e1c9b9f6ff575a5f143e069cb0d4c0">Подробнее...</a><br /></td></tr>
+<tr class="separator:a55e1c9b9f6ff575a5f143e069cb0d4c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad1548d4a983891f9ba1e496b0eb70902"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_time.html">Time</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_event.html#ad1548d4a983891f9ba1e496b0eb70902">getEnd</a> () const</td></tr>
+<tr class="memdesc:ad1548d4a983891f9ba1e496b0eb70902"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить время окончания  <a href="class_event.html#ad1548d4a983891f9ba1e496b0eb70902">Подробнее...</a><br /></td></tr>
+<tr class="separator:ad1548d4a983891f9ba1e496b0eb70902"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab1abe1883de8fd866b1fec4230eed82d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_time.html">Time</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_event.html#ab1abe1883de8fd866b1fec4230eed82d">getDuration</a> () const</td></tr>
+<tr class="memdesc:ab1abe1883de8fd866b1fec4230eed82d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить длительность  <a href="class_event.html#ab1abe1883de8fd866b1fec4230eed82d">Подробнее...</a><br /></td></tr>
+<tr class="separator:ab1abe1883de8fd866b1fec4230eed82d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:ae116bf76fb01a92e000579a5a0d6f35c"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_event.html#ae116bf76fb01a92e000579a5a0d6f35c">name</a></td></tr>
+<tr class="memdesc:ae116bf76fb01a92e000579a5a0d6f35c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Название события  <a href="class_event.html#ae116bf76fb01a92e000579a5a0d6f35c">Подробнее...</a><br /></td></tr>
+<tr class="separator:ae116bf76fb01a92e000579a5a0d6f35c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afbf2d936571ffd5fef0e6d0987c5b61d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_time.html">Time</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_event.html#afbf2d936571ffd5fef0e6d0987c5b61d">start</a></td></tr>
+<tr class="memdesc:afbf2d936571ffd5fef0e6d0987c5b61d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Время начала события  <a href="class_event.html#afbf2d936571ffd5fef0e6d0987c5b61d">Подробнее...</a><br /></td></tr>
+<tr class="separator:afbf2d936571ffd5fef0e6d0987c5b61d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abfb1d6691b8f38eb2ce5240f823340bd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_time.html">Time</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_event.html#abfb1d6691b8f38eb2ce5240f823340bd">end</a></td></tr>
+<tr class="memdesc:abfb1d6691b8f38eb2ce5240f823340bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Время окончания события  <a href="class_event.html#abfb1d6691b8f38eb2ce5240f823340bd">Подробнее...</a><br /></td></tr>
+<tr class="separator:abfb1d6691b8f38eb2ce5240f823340bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3667a4f3c3637de9d8415d31c81644b7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_time.html">Time</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_event.html#a3667a4f3c3637de9d8415d31c81644b7">duration</a></td></tr>
+<tr class="memdesc:a3667a4f3c3637de9d8415d31c81644b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Длительность события (вычисляется автоматически)  <a href="class_event.html#a3667a4f3c3637de9d8415d31c81644b7">Подробнее...</a><br /></td></tr>
+<tr class="separator:a3667a4f3c3637de9d8415d31c81644b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс для представления события с временными интервалами </p>
+<p>Содержит название события, время начала, окончания и длительность. </p>
+</div><h2 class="groupheader">Конструктор(ы)</h2>
+<a id="a3380b6acf1e84d4eed1c0d597788e210"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3380b6acf1e84d4eed1c0d597788e210">&#9670;&nbsp;</a></span>Event()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Event::Event </td>
+          <td>(</td>
+          <td class="paramtype">std::string&#160;</td>
+          <td class="paramname"><em>eventName</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_time.html">Time</a>&#160;</td>
+          <td class="paramname"><em>startTime</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_time.html">Time</a>&#160;</td>
+          <td class="paramname"><em>endTime</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Конструктор события </p>
+<p>Конструктор <a class="el" href="class_event.html" title="Класс для представления события с временными интервалами">Event</a>.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">eventName</td><td>Название события </td></tr>
+    <tr><td class="paramname">startTime</td><td>Время начала </td></tr>
+    <tr><td class="paramname">endTime</td><td>Время окончания</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Длительность вычисляется как разность между окончанием и началом</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">eventName</td><td>Название события </td></tr>
+    <tr><td class="paramname">startTime</td><td>Время начала </td></tr>
+    <tr><td class="paramname">endTime</td><td>Время окончания </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">Методы</h2>
+<a id="ab1abe1883de8fd866b1fec4230eed82d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1abe1883de8fd866b1fec4230eed82d">&#9670;&nbsp;</a></span>getDuration()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_time.html">Time</a> Event::getDuration </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Получить длительность </p>
+
+</div>
+</div>
+<a id="ad1548d4a983891f9ba1e496b0eb70902"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1548d4a983891f9ba1e496b0eb70902">&#9670;&nbsp;</a></span>getEnd()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_time.html">Time</a> Event::getEnd </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Получить время окончания </p>
+
+</div>
+</div>
+<a id="a36453ab5a21b660a61f2a0369e2689e8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36453ab5a21b660a61f2a0369e2689e8">&#9670;&nbsp;</a></span>getName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Event::getName </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Получить название </p>
+
+</div>
+</div>
+<a id="a55e1c9b9f6ff575a5f143e069cb0d4c0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a55e1c9b9f6ff575a5f143e069cb0d4c0">&#9670;&nbsp;</a></span>getStart()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_time.html">Time</a> Event::getStart </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Получить время начала </p>
+
+</div>
+</div>
+<a id="a36bf29764425129410ffd4bd0f2cd09a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36bf29764425129410ffd4bd0f2cd09a">&#9670;&nbsp;</a></span>showInfo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Event::showInfo </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Вывод информации о событии </p>
+
+</div>
+</div>
+<h2 class="groupheader">Данные класса</h2>
+<a id="a3667a4f3c3637de9d8415d31c81644b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3667a4f3c3637de9d8415d31c81644b7">&#9670;&nbsp;</a></span>duration</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_time.html">Time</a> Event::duration</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Длительность события (вычисляется автоматически) </p>
+
+</div>
+</div>
+<a id="abfb1d6691b8f38eb2ce5240f823340bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abfb1d6691b8f38eb2ce5240f823340bd">&#9670;&nbsp;</a></span>end</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_time.html">Time</a> Event::end</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Время окончания события </p>
+
+</div>
+</div>
+<a id="ae116bf76fb01a92e000579a5a0d6f35c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae116bf76fb01a92e000579a5a0d6f35c">&#9670;&nbsp;</a></span>name</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Event::name</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Название события </p>
+
+</div>
+</div>
+<a id="afbf2d936571ffd5fef0e6d0987c5b61d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afbf2d936571ffd5fef0e6d0987c5b61d">&#9670;&nbsp;</a></span>start</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_time.html">Time</a> Event::start</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Время начала события </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li><a class="el" href="_time_schedule_8h_source.html">TimeSchedule.h</a></li>
+<li><a class="el" href="main_8cpp.html">main.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="class_event.html">Event</a></li>
+    <li class="footer">Документация по Система управления расписанием. Последние изменения: Чт 6 Ноя 2025 08:31:37. Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,9 @@
+digraph "Event"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  Node1 [label="Event",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip="Класс для представления события с временными интервалами"];
+  Node2 -> Node1 [dir="back",color="darkorchid3",fontsize="10",style="dashed",label=" duration\nend\nstart" ,fontname="Helvetica"];
+  Node2 [label="Time",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$class_time.html",tooltip="Класс для работы со временем (часы, минуты, секунды)"];
+}
